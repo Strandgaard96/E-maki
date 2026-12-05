@@ -84,7 +84,7 @@ services:
     extends: *gpu
     # Runs with TOPIC_MODEL=local, through COMPOSE_PROFILES in .env.
     profiles: !override [topics-local]
-    image: ollama/ollama:0.40.15
+    image: ollama/ollama:0.40.19
     # Turn off Ollama's cloud models. Keep the LLM loaded; otherwise it
     # unloads after 5 idle minutes and every topic call waits ~10 s to load
     # it again.
