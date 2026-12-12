@@ -10,16 +10,16 @@
   },
   "dependencies": {
     "justified-layout": "^4.1.0",
-    "lucide-preact": "^1.77.0",
+    "lucide-preact": "^1.89.0",
     "photoswipe": "^5.4.4",
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.10",
     "@tailwindcss/cli": "^4.3.5",
-    "basecoat-css": "^1.1.0",
+    "basecoat-css": "^1.4.5",
     "esbuild": "^0.28.2",
-    "playwright-core": "^1.65.1",
+    "playwright-core": "^1.65.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
